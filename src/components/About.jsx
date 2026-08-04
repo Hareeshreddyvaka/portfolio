@@ -159,13 +159,13 @@ const About = () => {
                     <span style={{ color: "#00F5FF", fontWeight: 600 }}>
                       VIT Chennai
                     </span>{" "}
-                    with a 7.82 CGPA. Over the past two years, I have built and deployed projects spanning deep learning, multi-agent reinforcement learning, explainable AI, and applied cryptography, mostly as graded coursework with several extended independently.
+                    with a passion for building systems that see, reason, and coordinate. Over the past two years, I have designed and deployed intelligent solutions spanning Deep Learning, Multi-Agent Reinforcement Learning (MARL), Explainable AI (XAI), and Cryptography—forging a strong practical foundation through both coursework and independent research.
                   </p>
                   <p
                     className="text-sm leading-relaxed"
                     style={{ color: "rgba(255,255,255,0.5)" }}
                   >
-                    I learn fastest by building things, which is why most of my working knowledge comes from hands-on projects rather than lectures. Seeking roles in AI/ML Engineering, Data Science, or Software Development where that same build-first approach applies.
+                    I thrive on a build-first philosophy, translating complex theoretical architectures into robust, working software. Seeking roles in AI/ML Engineering, Data Science, or Software Development to build production-grade intelligent systems.
                   </p>
 
                   {/* Tags */}

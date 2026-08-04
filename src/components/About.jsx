@@ -153,23 +153,19 @@ const About = () => {
                   </h3>
                   <p
                     className="mb-4 text-sm leading-relaxed"
-                    style={{ color: "rgba(255,255,255,0.65)" }}
+                    style={{ color: "rgba(255,255,255,0.75)" }}
                   >
-                    Final-year CS student at{" "}
+                    Final-year Computer Science Engineering student (AI/ML specialization) at{" "}
                     <span style={{ color: "#00F5FF", fontWeight: 600 }}>
                       VIT Chennai
                     </span>{" "}
-                    specializing in AI &amp; Machine Learning. I build
-                    things — from multi-agent reinforcement learning systems
-                    to explainable medical AI. I learn fastest by building.
+                    with a 7.82 CGPA. Over the past two years, I have built and deployed projects spanning deep learning, multi-agent reinforcement learning, explainable AI, and applied cryptography, mostly as graded coursework with several extended independently.
                   </p>
                   <p
                     className="text-sm leading-relaxed"
                     style={{ color: "rgba(255,255,255,0.5)" }}
                   >
-                    When I'm not training neural nets, I'm pushing code to
-                    GitHub, building full-stack applications, or exploring
-                    the intersection of cryptography and intelligent systems.
+                    I learn fastest by building things, which is why most of my working knowledge comes from hands-on projects rather than lectures. Seeking roles in AI/ML Engineering, Data Science, or Software Development where that same build-first approach applies.
                   </p>
 
                   {/* Tags */}

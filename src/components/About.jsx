@@ -159,7 +159,7 @@ const About = () => {
                     <span style={{ color: "#00F5FF", fontWeight: 600 }}>
                       VIT Chennai
                     </span>{" "}
-                    with a passion for building systems that see, reason, and coordinate. Over the past two years, I have designed and deployed intelligent solutions spanning Deep Learning, Multi-Agent Reinforcement Learning (MARL), Explainable AI (XAI), and Cryptography—forging a strong practical foundation through both coursework and independent research.
+                    with a passion for building systems that see, reason, and coordinate. Over the past two years, I have designed and deployed intelligent solutions spanning Deep Learning, Multi-Agent Reinforcement Learning (MARL), Explainable AI (XAI), and Cryptography forging a strong practical foundation through both coursework and independent research.
                   </p>
                   <p
                     className="text-sm leading-relaxed"

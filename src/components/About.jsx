@@ -9,7 +9,6 @@ gsap.registerPlugin(ScrollTrigger);
 
 const stats = [
   { value: "7.82", label: "CGPA", suffix: "" },
-  { value: "120", label: "Problems Solved", suffix: "+" },
   { value: "7", label: "Projects Built", suffix: "+" },
   { value: "2027", label: "Graduation Year", suffix: "" },
 ];
@@ -169,7 +168,7 @@ const About = () => {
                     style={{ color: "rgba(255,255,255,0.5)" }}
                   >
                     When I'm not training neural nets, I'm pushing code to
-                    GitHub, solving algorithmic challenges, or exploring
+                    GitHub, building full-stack applications, or exploring
                     the intersection of cryptography and intelligent systems.
                   </p>
 
@@ -254,18 +253,18 @@ const About = () => {
               </div>
 
               {/* Stats grid */}
-              <div className="mt-2 grid grid-cols-2 gap-4">
+              <div className="mt-2 grid grid-cols-3 gap-3">
                 {stats.map((stat, i) => (
                   <div
                     key={i}
-                    className="flex flex-col items-center justify-center rounded-xl py-4 text-center"
+                    className="flex flex-col items-center justify-center rounded-xl py-3 px-1 text-center"
                     style={{
                       background: "rgba(0,0,0,0.3)",
                       border: "1px solid rgba(255,255,255,0.06)",
                     }}
                   >
                     <span
-                      className="text-2xl font-black"
+                      className="text-xl font-black"
                       style={{
                         color: i % 2 === 0 ? "#00F5FF" : "#a78bfa",
                         textShadow:
@@ -278,7 +277,7 @@ const About = () => {
                       {stat.suffix}
                     </span>
                     <span
-                      className="mt-1 text-[10px] font-medium uppercase tracking-wider"
+                      className="mt-1 text-[9px] font-medium uppercase tracking-wider"
                       style={{ color: "rgba(255,255,255,0.4)" }}
                     >
                       {stat.label}
@@ -306,82 +305,101 @@ const About = () => {
                 >
                   B.Tech CSE (AI &amp; ML) · 2023–2027
                 </p>
+                <div className="mt-2 flex items-center justify-center gap-2 border-t border-white/5 pt-2 text-[9px] font-mono text-cyan-glow/80">
+                  <span>Class XII: 97.5%</span>
+                  <span>•</span>
+                  <span>Class X: 100%</span>
+                </div>
               </div>
             </BentoCard>
           </div>
 
-          {/* Card 3 — LeetCode */}
-          <div ref={(el) => (cardsRef.current[2] = el)}>
-            <BentoCard>
-              <div
-                className="mb-3 flex items-center gap-2 text-xs font-semibold uppercase tracking-widest"
-                style={{ color: "#00F5FF" }}
-              >
-                <span
-                  className="inline-block h-px w-6"
-                  style={{ background: "#00F5FF" }}
-                />
-                Problem Solving
-              </div>
-
-              <div className="flex items-center gap-4">
-                <div
-                  className="flex h-16 w-16 flex-shrink-0 items-center justify-center rounded-full text-xl font-black"
-                  style={{
-                    background: "rgba(0,245,255,0.08)",
-                    border: "2px solid rgba(0,245,255,0.3)",
-                    color: "#00F5FF",
-                  }}
-                >
-                  120+
-                </div>
-                <div>
-                  <p className="font-bold text-white">Problems Solved</p>
-                  <p
-                    className="text-xs mt-1"
-                    style={{ color: "rgba(255,255,255,0.5)" }}
+          {/* Card 3 — IBM Certification (col-span-2) */}
+          <div ref={(el) => (cardsRef.current[2] = el)} className="md:col-span-2">
+            <BentoCard className="h-full">
+              <div className="flex h-full flex-col justify-between gap-4 sm:flex-row sm:items-center">
+                <div className="flex-1">
+                  <div
+                    className="mb-3 flex items-center gap-2 text-xs font-semibold uppercase tracking-widest"
+                    style={{ color: "#00F5FF" }}
                   >
-                    Arrays · Graphs · Dynamic Programming
-                  </p>
-                </div>
-              </div>
+                    <span
+                      className="inline-block h-px w-6"
+                      style={{ background: "#00F5FF" }}
+                    />
+                    Certification
+                  </div>
 
-              <div className="mt-4 space-y-2">
-                {[
-                  { label: "Arrays & Strings", pct: 82 },
-                  { label: "Graphs & Trees", pct: 74 },
-                  { label: "Dynamic Programming", pct: 68 },
-                ].map((item) => (
-                  <div key={item.label}>
-                    <div className="flex justify-between text-[10px] mb-1">
-                      <span style={{ color: "rgba(255,255,255,0.55)" }}>
-                        {item.label}
-                      </span>
-                      <span style={{ color: "#00F5FF" }}>{item.pct}%</span>
-                    </div>
+                  <div className="flex items-start gap-4">
                     <div
-                      className="h-1 w-full rounded-full overflow-hidden"
-                      style={{ background: "rgba(255,255,255,0.08)" }}
+                      className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl text-xs font-black text-white"
+                      style={{
+                        background: "linear-gradient(135deg, #0f62fe, #4589ff)",
+                        boxShadow: "0 4px 16px rgba(15,98,254,0.3)",
+                      }}
                     >
-                      <div
-                        className="h-full rounded-full"
-                        style={{
-                          width: `${item.pct}%`,
-                          background:
-                            "linear-gradient(90deg, #00F5FF, #7C3AED)",
-                          boxShadow: "0 0 6px rgba(0,245,255,0.4)",
-                        }}
-                      />
+                      IBM
+                    </div>
+                    <div>
+                      <p className="text-base font-bold text-white leading-snug">
+                        Generative AI Using IBM Watsonx
+                      </p>
+                      <p
+                        className="text-xs mt-0.5"
+                        style={{ color: "rgba(255,255,255,0.5)" }}
+                      >
+                        IBM SkillsBuild · 2025
+                      </p>
                     </div>
                   </div>
-                ))}
+
+                  {/* Skills tags */}
+                  <div className="mt-4 flex flex-wrap gap-1.5">
+                    {["Generative AI", "IBM watsonx", "Prompt Engineering", "LLMs"].map((tag) => (
+                      <span
+                        key={tag}
+                        className="rounded-full px-2.5 py-0.5 text-[10px] font-mono"
+                        style={{
+                          background: "rgba(15,98,254,0.1)",
+                          border: "1px solid rgba(15,98,254,0.25)",
+                          color: "#60A5FA",
+                        }}
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="flex sm:flex-col items-center justify-end">
+                  <a
+                    href="/assets/ibm-genai-cert.png"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-xs font-semibold uppercase tracking-wider transition-all duration-200"
+                    style={{
+                      background: "rgba(15,98,254,0.15)",
+                      border: "1px solid rgba(15,98,254,0.35)",
+                      color: "#4589ff",
+                      whiteSpace: "nowrap",
+                    }}
+                    onMouseEnter={(e) => {
+                      e.currentTarget.style.background = "rgba(15,98,254,0.28)";
+                    }}
+                    onMouseLeave={(e) => {
+                      e.currentTarget.style.background = "rgba(15,98,254,0.15)";
+                    }}
+                  >
+                    View Certificate →
+                  </a>
+                </div>
               </div>
             </BentoCard>
           </div>
 
           {/* Card 4 — Location & Availability */}
           <div ref={(el) => (cardsRef.current[3] = el)}>
-            <BentoCard>
+            <BentoCard className="h-full">
               <div
                 className="mb-3 flex items-center gap-2 text-xs font-semibold uppercase tracking-widest"
                 style={{ color: "#7C3AED" }}
@@ -393,7 +411,7 @@ const About = () => {
                 Location
               </div>
 
-              <div className="flex items-center gap-3 mb-5">
+              <div className="flex items-center gap-3 mb-4">
                 <span className="text-2xl">🇮🇳</span>
                 <div>
                   <p className="font-semibold text-white">Chennai, Tamil Nadu</p>
@@ -408,7 +426,7 @@ const About = () => {
 
               {/* Availability badge */}
               <div
-                className="flex items-center gap-2 rounded-full px-4 py-2.5"
+                className="flex items-center gap-2 rounded-full px-4 py-2"
                 style={{
                   background: "rgba(0,200,80,0.08)",
                   border: "1px solid rgba(0,200,80,0.25)",
@@ -447,67 +465,6 @@ const About = () => {
                   <span>+91 8309628645</span>
                 </div>
               </div>
-            </BentoCard>
-          </div>
-
-          {/* Card 5 — IBM Certification */}
-          <div ref={(el) => (cardsRef.current[4] = el)}>
-            <BentoCard>
-              <div
-                className="mb-3 flex items-center gap-2 text-xs font-semibold uppercase tracking-widest"
-                style={{ color: "#00F5FF" }}
-              >
-                <span
-                  className="inline-block h-px w-6"
-                  style={{ background: "#00F5FF" }}
-                />
-                Certification
-              </div>
-
-              <div className="flex items-start gap-4">
-                <div
-                  className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl text-xs font-black text-white"
-                  style={{
-                    background: "linear-gradient(135deg, #0f62fe, #4589ff)",
-                    boxShadow: "0 4px 16px rgba(15,98,254,0.3)",
-                  }}
-                >
-                  IBM
-                </div>
-                <div>
-                  <p
-                    className="text-sm font-bold text-white leading-snug"
-                  >
-                    IBM Generative AI
-                  </p>
-                  <p
-                    className="text-xs mt-0.5"
-                    style={{ color: "rgba(255,255,255,0.5)" }}
-                  >
-                    IBM Skills Build · 2024
-                  </p>
-                </div>
-              </div>
-
-              <a
-                href="/assets/ibm-genai-cert.png"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-5 flex w-full items-center justify-center gap-2 rounded-full py-2 text-xs font-semibold uppercase tracking-wider transition-all duration-200"
-                style={{
-                  background: "rgba(15,98,254,0.12)",
-                  border: "1px solid rgba(15,98,254,0.3)",
-                  color: "#4589ff",
-                }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.background = "rgba(15,98,254,0.2)";
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.background = "rgba(15,98,254,0.12)";
-                }}
-              >
-                View Certificate →
-              </a>
             </BentoCard>
           </div>
         </div>

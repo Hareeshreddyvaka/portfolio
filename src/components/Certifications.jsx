@@ -83,7 +83,7 @@ const Certifications = () => {
                 </div>
                 <div className="flex items-center gap-2">
                   <span className="text-xs font-mono text-white/40">Year</span>
-                  <span className="text-xs font-general text-white/80">2024</span>
+                  <span className="text-xs font-general text-white/80">2025</span>
                 </div>
               </div>
 
@@ -107,10 +107,9 @@ const Certifications = () => {
         </div>
 
         {/* Academic highlights */}
-        <div className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl mx-auto">
           {[
             { icon: "📊", label: "CGPA", value: "7.82", sub: "VIT Chennai | AI/ML" },
-            { icon: "💻", label: "Problems Solved", value: "120+", sub: "Arrays, Graphs, DP" },
             { icon: "🔬", label: "Projects", value: "7+", sub: "AI/ML focused" },
           ].map((stat) => (
             <div key={stat.label} className="neural-card rounded-xl p-4 text-center">

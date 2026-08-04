@@ -3,7 +3,8 @@
     "name": "Vaka Hareesh Reddy",
     "title": "CS Engineering | AI/ML Specialist | Full-Stack Developer",
     "bio": "Building cinematic experiences with code",
-    "email": "vakahareesh.reddy2023@vitstudent.ac.in",
+    "email": "hareeshreddyvaka2006@gmail.com",
+    "website": "https://hareeshreddyvaka.in",
     "social": {
       "github": "https://github.com/Hareeshreddyvaka",
       "linkedin": "https://www.linkedin.com/in/hareesh-reddy-vaka",
@@ -14,12 +15,37 @@
     "school": "VIT Chennai",
     "degree": "B.Tech Computer Science Engineering",
     "specialization": "AI/ML",
-    "startYear": 2022,
-    "endYear": 2026,
+    "startYear": 2023,
+    "endYear": 2027,
     "cgpa": 7.82,
     "credits": 89,
     "semester": "3-2"
   },
+  "educationHistory": [
+    {
+      "level": "Class X (Secondary Education)",
+      "institution": "Sri Surya Vidyaniketan",
+      "board": "Board of Secondary Education, AP",
+      "location": "Ongole, Andhra Pradesh, India",
+      "year": 2021,
+      "score": "600/600 (100%)"
+    },
+    {
+      "level": "Class XII (Intermediate)",
+      "institution": "Narayana Junior College",
+      "board": "Board of Intermediate Education, AP",
+      "location": "Vijayawada, Andhra Pradesh, India",
+      "year": 2023,
+      "score": "975/1000 (97.5%)"
+    },
+    {
+      "level": "B.Tech CSE (AI & ML)",
+      "institution": "Vellore Institute of Technology (VIT)",
+      "location": "Chennai, Tamil Nadu, India",
+      "period": "Aug 2023 – Jul 2027",
+      "cgpa": "7.82/10"
+    }
+  ],
   "projects": [
     {
       "id": "proj_001",

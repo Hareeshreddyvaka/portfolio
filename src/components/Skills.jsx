@@ -167,7 +167,7 @@ const Skills = () => {
             containerClass="!text-left text-white"
           />
           <p className="mt-4 max-w-xl text-sm font-general text-[#8892a4] leading-relaxed">
-            Built across coursework, personal projects, and late-night problem solving.
+            Built across coursework, personal research, and hands-on engineering.
             Most of what I know came from building things, not from lectures.
           </p>
         </div>

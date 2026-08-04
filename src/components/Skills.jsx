@@ -39,7 +39,6 @@ const skillCategories = [
     color: "#A855F7",
     skills: [
       { name: "React", level: 90 },
-      { name: "HTML / CSS", level: 90 },
       { name: "Node.js", level: 84 },
       { name: "Express", level: 82 },
       { name: "Flask / FastAPI", level: 80 },

@@ -155,7 +155,7 @@ const About = () => {
                     className="mb-4 text-sm leading-relaxed"
                     style={{ color: "rgba(255,255,255,0.65)" }}
                   >
-                    Third-year CS student at{" "}
+                    Final-year CS student at{" "}
                     <span style={{ color: "#00F5FF", fontWeight: 600 }}>
                       VIT Chennai
                     </span>{" "}

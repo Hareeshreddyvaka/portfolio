@@ -70,6 +70,7 @@ const specializations = [
   { label: "CNN / LSTM / Transformers", icon: "🔬" },
   { label: "MARL (MAPPO / PPO)", icon: "🤖" },
   { label: "XAI (SHAP, Grad-CAM)", icon: "🔍" },
+  { label: "Model Context Protocol (MCP)", icon: "🔌" },
   { label: "Curriculum Learning + GAE", icon: "📈" },
   { label: "AES-256 / RSA-2048 / TOTP", icon: "🔐" },
   { label: "MediaPipe / OpenCV", icon: "👁️" },

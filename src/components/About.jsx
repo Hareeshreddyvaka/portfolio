@@ -310,84 +310,93 @@ const About = () => {
             </BentoCard>
           </div>
 
-          {/* Card 3 — IBM Certification (col-span-2) */}
+          {/* Card 3 — Certifications (col-span-2) */}
           <div ref={(el) => (cardsRef.current[2] = el)} className="md:col-span-2">
             <BentoCard className="h-full">
-              <div className="flex h-full flex-col justify-between gap-4 sm:flex-row sm:items-center">
-                <div className="flex-1">
+              <div className="flex flex-col justify-between h-full gap-4">
+                <div className="flex items-center justify-between">
                   <div
-                    className="mb-3 flex items-center gap-2 text-xs font-semibold uppercase tracking-widest"
+                    className="flex items-center gap-2 text-xs font-semibold uppercase tracking-widest"
                     style={{ color: "#00F5FF" }}
                   >
                     <span
                       className="inline-block h-px w-6"
                       style={{ background: "#00F5FF" }}
                     />
-                    Certification
+                    Certifications &amp; Credentials
                   </div>
-
-                  <div className="flex items-start gap-4">
-                    <div
-                      className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl text-xs font-black text-white"
-                      style={{
-                        background: "linear-gradient(135deg, #0f62fe, #4589ff)",
-                        boxShadow: "0 4px 16px rgba(15,98,254,0.3)",
-                      }}
-                    >
-                      IBM
-                    </div>
-                    <div>
-                      <p className="text-base font-bold text-white leading-snug">
-                        Generative AI Using IBM Watsonx
-                      </p>
-                      <p
-                        className="text-xs mt-0.5"
-                        style={{ color: "rgba(255,255,255,0.5)" }}
-                      >
-                        IBM SkillsBuild · 2025
-                      </p>
-                    </div>
-                  </div>
-
-                  {/* Skills tags */}
-                  <div className="mt-4 flex flex-wrap gap-1.5">
-                    {["Generative AI", "IBM watsonx", "Prompt Engineering", "LLMs"].map((tag) => (
-                      <span
-                        key={tag}
-                        className="rounded-full px-2.5 py-0.5 text-[10px] font-mono"
-                        style={{
-                          background: "rgba(15,98,254,0.1)",
-                          border: "1px solid rgba(15,98,254,0.25)",
-                          color: "#60A5FA",
-                        }}
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
+                  <a
+                    href="#certifications"
+                    className="text-xs font-mono text-cyan-glow hover:underline flex items-center gap-1"
+                  >
+                    View All →
+                  </a>
                 </div>
 
-                <div className="flex sm:flex-col items-center justify-end">
-                  <a
-                    href="/assets/ibm-genai-cert.png"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-xs font-semibold uppercase tracking-wider transition-all duration-200"
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  {/* MCP Cert */}
+                  <div
+                    className="rounded-xl p-3.5 flex flex-col justify-between"
                     style={{
-                      background: "rgba(15,98,254,0.15)",
-                      border: "1px solid rgba(15,98,254,0.35)",
-                      color: "#4589ff",
-                      whiteSpace: "nowrap",
-                    }}
-                    onMouseEnter={(e) => {
-                      e.currentTarget.style.background = "rgba(15,98,254,0.28)";
-                    }}
-                    onMouseLeave={(e) => {
-                      e.currentTarget.style.background = "rgba(15,98,254,0.15)";
+                      background: "rgba(245, 158, 11, 0.08)",
+                      border: "1px solid rgba(245, 158, 11, 0.25)",
                     }}
                   >
-                    View Certificate →
-                  </a>
+                    <div>
+                      <div className="flex items-center justify-between mb-2">
+                        <span className="text-[10px] font-mono uppercase tracking-widest text-amber-400">
+                          Anthropic Academy
+                        </span>
+                        <span className="text-[10px] font-mono text-white/40">2026</span>
+                      </div>
+                      <p className="text-sm font-bold text-white leading-snug">
+                        Introduction to MCP
+                      </p>
+                      <p className="text-xs font-general text-white/60 mt-1">
+                        Model Context Protocol, agent tools, server/client integration.
+                      </p>
+                    </div>
+                    <a
+                      href="/assets/intro_mcp_cert.png"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-3 inline-flex items-center gap-1 text-[11px] font-mono text-amber-400 hover:text-amber-300"
+                    >
+                      View Credential ↗
+                    </a>
+                  </div>
+
+                  {/* IBM Cert */}
+                  <div
+                    className="rounded-xl p-3.5 flex flex-col justify-between"
+                    style={{
+                      background: "rgba(15,98,254,0.08)",
+                      border: "1px solid rgba(15,98,254,0.25)",
+                    }}
+                  >
+                    <div>
+                      <div className="flex items-center justify-between mb-2">
+                        <span className="text-[10px] font-mono uppercase tracking-widest text-blue-400">
+                          IBM SkillsBuild
+                        </span>
+                        <span className="text-[10px] font-mono text-white/40">2025</span>
+                      </div>
+                      <p className="text-sm font-bold text-white leading-snug">
+                        Generative AI Using IBM Watsonx
+                      </p>
+                      <p className="text-xs font-general text-white/60 mt-1">
+                        Enterprise AI, prompt engineering, and LLM application development.
+                      </p>
+                    </div>
+                    <a
+                      href="/assets/ibm-genai-cert.png"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-3 inline-flex items-center gap-1 text-[11px] font-mono text-blue-400 hover:text-blue-300"
+                    >
+                      View Credential ↗
+                    </a>
+                  </div>
                 </div>
               </div>
             </BentoCard>

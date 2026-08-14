@@ -783,3 +783,28 @@ pm run build passed)
 ### Verification Results
 - npx vite build: PASS (built cleanly in 2.27s)
 - npx tsc --noEmit: PASS (0 errors)
+
+---
+
+## SPRINT 2.9 - NEW CERTIFICATION & CV UPDATE
+**Date:** 2026-08-14
+**Status:** PASS | TSC CLEAN | CERTIFICATION ADDED & CV UPDATED
+
+### What Changed
+- **NEW CERTIFICATION ADDED**:
+  - Added "Introduction to MCP" (Anthropic Academy, 2026) credential card to [`Certifications.jsx`](file:///c:/Users/myself/Desktop/Projects/hareesh-portfolio-1/src/components/Certifications.jsx) featuring `/assets/intro_mcp_cert.png`.
+  - Updated [`About.jsx`](file:///c:/Users/myself/Desktop/Projects/hareesh-portfolio-1/src/components/About.jsx) Bento grid Card 3 to showcase both Introduction to MCP (Anthropic Academy) and IBM Watsonx certifications.
+  - Added `cert_mcp` milestone item to [`Timeline.jsx`](file:///c:/Users/myself/Desktop/Projects/hareesh-portfolio-1/src/components/Timeline.jsx).
+  - Added `Model Context Protocol (MCP)` pill to specializations in [`Skills.jsx`](file:///c:/Users/myself/Desktop/Projects/hareesh-portfolio-1/src/components/Skills.jsx).
+  - Added `Introduction to MCP` entry to `certifications` array in [`portfolio.json`](file:///c:/Users/myself/Desktop/Projects/hareesh-portfolio-1/public/portfolio.json).
+- **CV FILE UPDATED**:
+  - Copied latest [`Vaka_Hareesh_Reddy_CV.pdf`](file:///c:/Users/myself/Desktop/Projects/hareesh-portfolio-1/public/Vaka_Hareesh_Reddy_CV.pdf) from root into `public/` directory so downloadable CV links serve the latest PDF.
+- **IMAGE ASSETS CLEANUP**:
+  - Removed 15 unused leftover template images from [`public/img`](file:///c:/Users/myself/Desktop/Projects/hareesh-portfolio-1/public/img).
+
+### Verification Results
+- npx vite build: PASS (built cleanly in 2.04s)
+- npx tsc --noEmit: PASS (0 errors)
+- npm run test:run: Fail (No test files found in suite, pre-existing condition)
+- graphify update .: Fail (missing CLI tool in environment)
+

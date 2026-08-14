@@ -267,9 +267,18 @@
   ],
   "certifications": [
     {
+      "id": "cert_002",
+      "title": "Introduction to MCP",
+      "issuer": "Anthropic Academy",
+      "date": "2026",
+      "certificateImage": "/assets/intro_mcp_cert.png",
+      "credentialUrl": "#",
+      "description": "Mastered Model Context Protocol (MCP) concepts, server & client integration, tool creation, and context handling for LLMs."
+    },
+    {
       "id": "cert_001",
       "title": "Gen AI Using IBM Watsonx",
-      "issuer": "IBM",
+      "issuer": "IBM SkillsBuild",
       "date": "2025",
       "certificateImage": "/assets/ibm-genai-cert.png",
       "credentialUrl": "#",

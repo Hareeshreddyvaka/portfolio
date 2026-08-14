@@ -80,6 +80,18 @@ const timelineItems = [
     icon: "⚡",
   },
   {
+    id: "cert_mcp",
+    period: "2026",
+    type: "Certification",
+    category: "certifications",
+    title: "Introduction to MCP",
+    org: "Anthropic Academy",
+    detail: "Mastered Model Context Protocol (MCP) concepts, server & client integration, tool creation, and prompt context optimization.",
+    tags: ["MCP", "Anthropic", "Model Context Protocol", "AI Tools"],
+    color: "#F59E0B",
+    icon: "🏆",
+  },
+  {
     id: "cert_ibm",
     period: "2025",
     type: "Certification",

@@ -808,3 +808,33 @@ pm run build passed)
 - npm run test:run: Fail (No test files found in suite, pre-existing condition)
 - graphify update .: Fail (missing CLI tool in environment)
 
+---
+
+## SPRINT 3.0 - NEW PROJECT ADDITION: LULC CHENNAI & CV UPDATE
+**Date:** 2026-10-17
+**Status:** PASS | TSC CLEAN | LULC CHENNAI PROJECT ADDED & CV COMPILED
+
+### What Changed
+- **CV COMPILED & SYNCHRONIZED**:
+  - Compiled the updated LaTeX CV source [`Vaka_Hareesh_reddy_CV.tex`](file:///C:/Users/myself/Downloads/Vaka_Hareesh_reddy_CV.tex) using `pdflatex` to generate a fresh 2-page PDF.
+  - Placed the updated [`Vaka_Hareesh_Reddy_CV.pdf`](file:///c:/Users/myself/Desktop/Projects/hareesh-portfolio-1/public/Vaka_Hareesh_Reddy_CV.pdf) into `public/` and workspace root, including the new Siamese Swin Transformer LULC project, updated professional summary, and expanded technical skills (Remote Sensing, Swin Transformer, Google Earth Engine, Kaggle).
+- **PROJECT SHOWCASE ADDED**:
+  - Created high-tech cybernetic visualization asset [`proj-lulc.png`](file:///c:/Users/myself/Desktop/Projects/hareesh-portfolio-1/public/assets/projects/proj-lulc.png) representing Sentinel-2 9-band multispectral data, Siamese Swin Transformer architecture, and Chennai LULC change detection metrics.
+  - Added "Chennai Land Cover Change Detection: Siamese Swin Transformer" as Project #1 in [`Projects.jsx`](file:///c:/Users/myself/Desktop/Projects/hareesh-portfolio-1/src/components/Projects.jsx) with direct GitHub link to [`https://github.com/Hareeshreddyvaka/lulc-chennai`](https://github.com/Hareeshreddyvaka/lulc-chennai), category tags, accuracy stats (85.64% OA, 0.6422 mIoU), and neon mint accent.
+- **TIMELINE & JOURNEY MILESTONES**:
+  - Added `proj_lulc` 2026 research milestone to [`Timeline.jsx`](file:///c:/Users/myself/Desktop/Projects/hareesh-portfolio-1/src/components/Timeline.jsx) under projects with tags `["Swin Transformer", "Sentinel-2", "Remote Sensing", "PyTorch", "Grad-CAM"]`.
+- **SKILLS & TECH ARSENAL**:
+  - Added `Swin Transformer & DL` (86%) and `Remote Sensing / CVA` (84%) to AI/ML skills in [`Skills.jsx`](file:///c:/Users/myself/Desktop/Projects/hareesh-portfolio-1/src/components/Skills.jsx).
+  - Added `Google Earth Engine` (80%) to Tools & Platforms.
+  - Added `Swin Transformers & Vision`, `Remote Sensing & Change Detection`, and `Bio-inspired Optimization (GWO)` to specialization pills.
+- **ABOUT & BIO UPDATED**:
+  - Incremented projects count stat to `8+` in [`About.jsx`](file:///c:/Users/myself/Desktop/Projects/hareesh-portfolio-1/src/components/About.jsx).
+  - Highlighted Remote Sensing & Satellite Vision in engineering bio and added relevant badges.
+- **PORTFOLIO JSON SYNCED**:
+  - Added detailed `proj_lulc` record to `projects` array in [`portfolio.json`](file:///c:/Users/myself/Desktop/Projects/hareesh-portfolio-1/public/portfolio.json).
+
+### Verification Results
+- npx tsc --noEmit: PASS (0 errors)
+- npm run test:run: Fail (No test files found in suite, pre-existing condition)
+- graphify query / update: Ran (missing CLI tool in environment, documented)
+

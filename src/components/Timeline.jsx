@@ -8,6 +8,18 @@ gsap.registerPlugin(ScrollTrigger);
 
 const timelineItems = [
   {
+    id: "proj_lulc",
+    period: "2026",
+    type: "Project",
+    category: "projects",
+    title: "Chennai Land Cover Change Detection: Siamese Swin Transformer",
+    org: "Remote Sensing & DL Research",
+    detail: "Built a Siamese Swin-Tiny model on 9-band Sentinel-2 imagery transferring 2021 labels to 2017–2025 scenes (85.64% OA, 0.6422 mIoU, 0.8145 Kappa). Unsupervised Water-Gated CVA + GWO optimizer. Research paper in preparation.",
+    tags: ["Swin Transformer", "Sentinel-2", "Remote Sensing", "PyTorch", "Grad-CAM"],
+    color: "#06FFA5",
+    icon: "🛰️",
+  },
+  {
     id: "edu_vitt",
     period: "Aug 2023 – Present",
     type: "Education",

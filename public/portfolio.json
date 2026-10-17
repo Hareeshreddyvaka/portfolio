@@ -48,6 +48,45 @@
   ],
   "projects": [
     {
+      "id": "proj_lulc",
+      "title": "Chennai Land Cover Change Detection: Siamese Swin Transformer",
+      "description": "Engineered a Siamese Swin-Tiny vision transformer for 8-class multi-temporal Land Use / Land Cover (LULC) segmentation and bi-temporal change detection across 8 years (2017–2025) on 9-band Sentinel-2 imagery under single-epoch (2021) supervision. Achieved 85.64% overall accuracy and 64.22% mIoU (+16.17% OA over ResNet-18 baseline).",
+      "shortDescription": "Siamese Swin-Tiny Transformer for multi-temporal satellite LULC segmentation & change detection (2017–2025).",
+      "tags": [
+        "Deep Learning",
+        "Swin Transformer",
+        "Sentinel-2",
+        "Remote Sensing",
+        "PyTorch"
+      ],
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "Swin Transformer",
+        "Sentinel-2",
+        "OpenCV",
+        "Change Vector Analysis",
+        "Grad-CAM"
+      ],
+      "githubLink": "https://github.com/Hareeshreddyvaka/lulc-chennai",
+      "featured": true,
+      "details": {
+        "models": [
+          "Siamese Swin-Tiny",
+          "Bottleneck Self-Attention (BSA)",
+          "ASPP"
+        ],
+        "accuracy": "85.64% OA, 0.6422 mIoU, 0.8145 Kappa",
+        "techniques": [
+          "9-Band Multispectral Fusion",
+          "Water-Gated CVA",
+          "Bi-temporal Cross-Attention",
+          "Grey Wolf Optimizer (GWO)"
+        ],
+        "deployment": "PyTorch / Streamlit Dashboard"
+      }
+    },
+    {
       "id": "proj_001",
       "title": "Face Shape Classification & Virtual Hairstyle Try-On",
       "description": "Engineered a ResNet-based classifier that outperforms baseline CNNs, delivering accurate face shape predictions and personalized hairstyle mapping for enhanced user profiling.",

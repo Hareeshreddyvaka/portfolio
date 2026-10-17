@@ -9,6 +9,18 @@ gsap.registerPlugin(ScrollTrigger);
 const projects = [
   {
     id: 1,
+    title: "Chennai Land Cover Change Detection: Siamese Swin Transformer",
+    shortDesc: "Siamese Swin-Tiny model on 9-band Sentinel-2 imagery transferring 2021 labels to 2017–2025 scenes with 85.64% accuracy and 0.6422 mIoU.",
+    description: "Built a Siamese Swin-Tiny LULC model with bottleneck self-attention, ASPP, and bidirectional cross-attention. Engineered 9-band Sentinel-2 representations and unsupervised Water-Gated Change Vector Analysis. Bio-inspired GWO hyperparameter optimization.",
+    tags: ["Swin Transformer", "PyTorch", "Sentinel-2", "Change Detection", "Grad-CAM"],
+    category: "Remote Sensing / DL",
+    badgeClass: "badge-dl",
+    image: "/assets/projects/proj-lulc.png",
+    github: "https://github.com/Hareeshreddyvaka/lulc-chennai",
+    accent: "#06FFA5",
+  },
+  {
+    id: 2,
     title: "Face Shape Classification & Hairstyle Try-On",
     shortDesc: "3-model ensemble (EfficientNet-B3, MobileNetV2, CoAtNet-Tiny) achieving 89.6% accuracy across 5 face shape categories.",
     description: "Built a weighted soft-voting ensemble of three architectures. Added a virtual hairstyle try-on pipeline using MediaPipe facial landmarks and alpha compositing to overlay hairstyle images onto input photos.",
@@ -20,7 +32,7 @@ const projects = [
     accent: "#00F5FF",
   },
   {
-    id: 2,
+    id: 3,
     title: "Multi-Agent Warehouse Robot Coordination",
     shortDesc: "MAPPO system coordinating multiple warehouse robots with curriculum learning across 10×10 to 20×20 grid environments.",
     description: "Centralized critic architecture where each agent acts independently but the critic sees the full state during training. Applied Generalized Advantage Estimation (GAE) to reduce gradient variance.",
@@ -32,7 +44,7 @@ const projects = [
     accent: "#06FFA5",
   },
   {
-    id: 3,
+    id: 4,
     title: "DeepHealthX — Explainable Cardiac Detection",
     shortDesc: "Multi-modal deep learning model fusing clinical lab data, ECG signals, and cardiac MRI with full XAI layer.",
     description: "Three-input model with SHAP for tabular attribution, Grad-CAM for MRI spatial attention, and temporal gradient saliency for ECG decisions. Written up as an IEEE Access-format paper.",
@@ -44,7 +56,7 @@ const projects = [
     accent: "#A855F7",
   },
   {
-    id: 4,
+    id: 5,
     title: "SecureDocs — Cryptographic File Sharing",
     shortDesc: "Flask web app with AES-256-GCM file encryption, RSA-2048 key exchange, and TOTP-based 2FA login.",
     description: "Every file operation is written to an audit log. Document owners can grant or revoke recipient access with expiry controls. Simulated cloud storage and KMS demo pages included.",
@@ -56,7 +68,7 @@ const projects = [
     accent: "#F87171",
   },
   {
-    id: 5,
+    id: 6,
     title: "Automated Placement & Internship Tracker",
     shortDesc: "n8n workflow watching Gmail via OAuth2, using Google Gemini to extract structured fields from placement emails.",
     description: "Handled base64-encoded MIME payloads and routed parsed data into a centralized tracker. Extracts company, role, deadline, CTC, and eligibility automatically — no manual checking needed.",
@@ -68,7 +80,7 @@ const projects = [
     accent: "#FBBF24",
   },
   {
-    id: 6,
+    id: 7,
     title: "Car Rental Customer Feedback Analyzer",
     shortDesc: "IBM watsonx.ai-powered sentiment analysis dashboard identifying recurring complaint patterns in customer reviews.",
     description: "Classified reviews as positive, neutral, or negative, then visualized the sentiment breakdown to find recurring complaint patterns. Reduced manual review time by 68%.",

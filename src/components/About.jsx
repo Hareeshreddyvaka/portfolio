@@ -9,7 +9,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 const stats = [
   { value: "7.82", label: "CGPA", suffix: "" },
-  { value: "7", label: "Projects Built", suffix: "+" },
+  { value: "8", label: "Projects Built", suffix: "+" },
   { value: "2027", label: "Graduation Year", suffix: "" },
 ];
 
@@ -159,7 +159,7 @@ const About = () => {
                     <span style={{ color: "#00F5FF", fontWeight: 600 }}>
                       VIT Chennai
                     </span>{" "}
-                    with a passion for building systems that see, reason, and coordinate. Over the past two years, I have designed and deployed intelligent solutions spanning Deep Learning, Multi-Agent Reinforcement Learning (MARL), Explainable AI (XAI), and Cryptography forging a strong practical foundation through both coursework and independent research.
+                    with a passion for building systems that see, reason, and coordinate. Over the past two years, I have designed and deployed intelligent solutions spanning Deep Learning, Remote Sensing &amp; Satellite Vision, Multi-Agent Reinforcement Learning (MARL), Explainable AI (XAI), and Cryptography forging a strong practical foundation through both coursework and independent research.
                   </p>
                   <p
                     className="text-sm leading-relaxed"
@@ -172,11 +172,12 @@ const About = () => {
                   <div className="mt-5 flex flex-wrap gap-2">
                     {[
                       "PyTorch",
-                      "GSAP",
-                      "React",
+                      "Swin Transformer",
+                      "Remote Sensing",
                       "Computer Vision",
                       "MARL",
                       "XAI",
+                      "React",
                     ].map((tag) => (
                       <span
                         key={tag}

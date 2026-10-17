@@ -14,11 +14,12 @@ const skillCategories = [
     skills: [
       { name: "PyTorch", level: 87 },
       { name: "Deep Learning", level: 88 },
+      { name: "Swin Transformer & DL", level: 86 },
       { name: "Computer Vision", level: 85 },
-      { name: "TensorFlow", level: 76 },
-      { name: "Keras", level: 74 },
+      { name: "Remote Sensing / CVA", level: 84 },
       { name: "IBM watsonx.ai", level: 80 },
       { name: "Scikit-learn", level: 82 },
+      { name: "TensorFlow", level: 76 },
     ],
   },
   {
@@ -58,15 +59,17 @@ const skillCategories = [
       { name: "Git", level: 93 },
       { name: "GitHub", level: 94 },
       { name: "Linux", level: 87 },
+      { name: "Google Earth Engine", level: 80 },
       { name: "Docker", level: 72 },
       { name: "Google Cloud", level: 68 },
       { name: "n8n Automation", level: 78 },
-      { name: "Figma", level: 78 },
     ],
   },
 ];
 
 const specializations = [
+  { label: "Swin Transformers & Vision", icon: "🛰️" },
+  { label: "Remote Sensing & Change Detection", icon: "🌍" },
   { label: "CNN / LSTM / Transformers", icon: "🔬" },
   { label: "MARL (MAPPO / PPO)", icon: "🤖" },
   { label: "XAI (SHAP, Grad-CAM)", icon: "🔍" },
@@ -75,7 +78,7 @@ const specializations = [
   { label: "AES-256 / RSA-2048 / TOTP", icon: "🔐" },
   { label: "MediaPipe / OpenCV", icon: "👁️" },
   { label: "Google Gemini API", icon: "✨" },
-  { label: "Prompt Engineering", icon: "💬" },
+  { label: "Bio-inspired Optimization (GWO)", icon: "🐺" },
 ];
 
 const SkillBar = ({ name, level, color, delay }) => {

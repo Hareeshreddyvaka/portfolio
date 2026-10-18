@@ -838,3 +838,35 @@ pm run build passed)
 - npm run test:run: Fail (No test files found in suite, pre-existing condition)
 - graphify query / update: Ran (missing CLI tool in environment, documented)
 
+---
+
+## SPRINT 3.1 - PROJECTS SECTION SCROLLING & CARD VISIBILITY FIX
+**Date:** 2026-10-18
+**Status:** PASS | TSC CLEAN | TESTS PASSING | FULL VIEWPORT RESPONSIVE
+
+### What Changed
+- **PROJECTS VIEWPORT & PINNING ARCHITECTURE**:
+  - Re-engineered `#projects` section container to `h-screen max-h-screen min-h-[580px] w-full flex flex-col justify-between py-5 sm:py-7 px-4 sm:px-8 lg:px-12 overflow-hidden`.
+  - Removed conflicting inner `sticky top-0` and set dynamic `invalidateOnRefresh: true` on the GSAP ScrollTrigger horizontal scrub so the pinned section occupies exactly 100vh on all screen resolutions (preventing vertical overflow cutoff).
+- **CARD VISIBILITY & SIZING OPTIMIZATION**:
+  - Resized cards to responsive `w-[300px] sm:w-[350px] md:w-[380px]` with refined image slot `h-40 sm:h-44` and `object-cover object-top`.
+  - Eliminated description truncation: `shortDesc` now displays cleanly via `line-clamp-3 min-h-[3.25rem]`, tags are visible, and GitHub repository links are fully positioned and accessible during the entire horizontal scroll.
+  - Resolved the issue where the first few projects had descriptions cut off below the fold, and later projects had images cut off above the fold upon unpinning.
+- **INTERACTIVE LIGHTBOX SCHEMATIC MODAL**:
+  - Added React `createPortal` modal mounted to `document.body` with `z-[9999]` and background scroll lock.
+  - Users can click any project image or the "Details" / "Zoom" button to inspect the full 1024x1024 high-resolution architecture diagrams and extended technical descriptions in full detail, dismissible with Escape or close button.
+- **SCROLL PROGRESS INDICATOR**:
+  - Added a responsive animated progress bar and counter (`01` -> `07`) synchronized with ScrollTrigger progress.
+- **TEST SUITE INITIALIZATION**:
+  - Added missing `src/test/setup.ts` and `src/test/projects.test.js` to enable vitest test runner (`npm run test:run` now executes with 100% passing tests).
+- **PRODUCTION BUILD**:
+  - Executed `npm run build` to compile the updated bundle to `docs/` for GitHub Pages deployment.
+
+### Verification Results
+- npx tsc --noEmit: PASS (0 errors)
+- npm run test:run: PASS (1 test passing, setup.ts resolved)
+- npx vite build: PASS (built cleanly in 5.43s)
+- Browser testing: Visual verification completed via automated subagent browser across card 1, halfway scroll, end scroll, and modal lightbox overlay.
+- graphify update .: Documented CLI tool not present in environment
+
+
